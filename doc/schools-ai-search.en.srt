@@ -1,0 +1,401 @@
+1
+00:00:00,600 --> 00:00:02,992
+Google just gave America's schools a
+choice.
+
+2
+00:00:03,632 --> 00:00:06,045
+Take our AI, or lose Google Search.
+
+3
+00:00:06,685 --> 00:00:10,784
+Not a rumour: it's in a Google blog post
+from the third of November.
+
+4
+00:00:11,424 --> 00:00:13,643
+Within a month, three of the four biggest
+
+5
+00:00:13,683 --> 00:00:16,397
+school districts in the country were
+pushing back.
+
+6
+00:00:17,037 --> 00:00:20,922
+Members of Congress asked the Justice
+Department to investigate.
+
+7
+00:00:21,562 --> 00:00:25,021
+And on the first of December, eight
+parents took Google to court.
+
+8
+00:00:25,661 --> 00:00:30,336
+But the real story is one sentence a
+Google executive said out loud.
+
+9
+00:00:30,976 --> 00:00:32,728
+And it's not only about schools.
+
+10
+00:00:34,968 --> 00:00:37,168
+Most American schools run on Google.
+
+11
+00:00:37,808 --> 00:00:40,338
+Students hand in work through Google
+Classroom
+
+12
+00:00:40,378 --> 00:00:42,909
+and type on Chromebooks their district
+bought.
+
+13
+00:00:43,549 --> 00:00:47,904
+By one count, nearly two thirds of school
+assignments touch a Google product.
+
+14
+00:00:48,544 --> 00:00:52,690
+In August, Google switched on a Gemini tab
+in Classroom by default,
+
+15
+00:00:52,730 --> 00:00:55,501
+for schools that already allowed its
+chatbot.
+
+16
+00:00:56,141 --> 00:00:59,109
+Then, on the third of November, it changed
+the rules.
+
+17
+00:00:59,749 --> 00:01:03,186
+Gemini, Gemini Notebook, Gemini in
+Classroom and Google
+
+18
+00:01:03,226 --> 00:01:06,600
+Search would all be switched off for
+student accounts.
+
+19
+00:01:07,240 --> 00:01:10,421
+A school administrator would have to turn
+each one back on.
+
+20
+00:01:11,061 --> 00:01:13,624
+Google called it control: schools choose.
+
+21
+00:01:14,264 --> 00:01:15,888
+But there's a catch in that list.
+
+22
+00:01:16,528 --> 00:01:17,939
+Google Search is on it.
+
+23
+00:01:19,779 --> 00:01:22,086
+Search now comes with AI built in.
+
+24
+00:01:22,726 --> 00:01:26,193
+AI Overviews write a summary at the top of
+the page,
+
+25
+00:01:26,233 --> 00:01:28,553
+and AI Mode answers like a chatbot.
+
+26
+00:01:29,193 --> 00:01:32,371
+Google said the school version of Search
+will keep both,
+
+27
+00:01:32,411 --> 00:01:35,532
+rebuilt to walk students through problems
+step by step.
+
+28
+00:01:36,172 --> 00:01:39,567
+So a school that says no to AI can't keep
+plain Search.
+
+29
+00:01:40,207 --> 00:01:43,602
+Students there will see a message that
+Search isn't available.
+
+30
+00:01:44,242 --> 00:01:48,938
+Google's vice president for education
+explained why to the New York Times.
+
+31
+00:01:49,578 --> 00:01:52,141
+"Search and AI are deeply integrated."
+
+32
+00:01:52,781 --> 00:01:54,341
+Hold on to that sentence.
+
+33
+00:01:54,981 --> 00:01:56,242
+We'll come back to it.
+
+34
+00:01:58,082 --> 00:01:59,941
+This part is awkward for Google.
+
+35
+00:02:00,581 --> 00:02:03,853
+Many big districts had already said no to
+student AI,
+
+36
+00:02:03,893 --> 00:02:05,853
+before Google forced the choice.
+
+37
+00:02:06,493 --> 00:02:10,948
+In September, New York City paused AI
+tools for its youngest students,
+
+38
+00:02:10,988 --> 00:02:12,938
+up to eighth grade, for a year.
+
+39
+00:02:13,578 --> 00:02:16,760
+The same day, Los Angeles blocked
+generative AI for
+
+40
+00:02:16,800 --> 00:02:20,109
+students on school laptops for the whole
+school year.
+
+41
+00:02:20,749 --> 00:02:23,621
+Chicago has blocked chatbots like ChatGPT
+
+42
+00:02:23,661 --> 00:02:26,746
+and Gemini for students since last
+December.
+
+43
+00:02:27,386 --> 00:02:30,439
+So for them, "turn off AI" was not a new
+idea.
+
+44
+00:02:31,079 --> 00:02:32,383
+Losing Search was.
+
+45
+00:02:33,023 --> 00:02:34,903
+The teachers' union came first.
+
+46
+00:02:35,543 --> 00:02:38,321
+Its president said Google had "prioritized
+its
+
+47
+00:02:38,361 --> 00:02:41,690
+business interests over the education of
+our children."
+
+48
+00:02:42,330 --> 00:02:46,087
+New York City has about half a million
+Chromebooks in students' hands.
+
+49
+00:02:46,727 --> 00:02:50,826
+It had already switched off the Gemini
+chatbot and AI Mode on them.
+
+50
+00:02:51,466 --> 00:02:56,290
+Its mayor wrote that no corporation should
+dictate how the city teaches its children.
+
+51
+00:02:56,930 --> 00:03:01,178
+In Chicago, about thirty people protested
+outside Google's office.
+
+52
+00:03:01,818 --> 00:03:05,550
+The district said that if it can't get
+Google Search without the AI,
+
+53
+00:03:05,590 --> 00:03:07,602
+it will look at other search options.
+
+54
+00:03:08,242 --> 00:03:10,357
+Los Angeles did something quieter.
+
+55
+00:03:10,997 --> 00:03:13,773
+Parents spoke at a school board meeting on
+a Friday.
+
+56
+00:03:14,413 --> 00:03:19,045
+By Monday, AI Overviews were gone from
+Google searches on school laptops.
+
+57
+00:03:19,685 --> 00:03:21,330
+The district hasn't said how.
+
+58
+00:03:21,970 --> 00:03:24,323
+A children's advocacy group, Fairplay,
+
+59
+00:03:24,363 --> 00:03:28,415
+said Google was trying to "strong-arm
+schools" into using its AI.
+
+60
+00:03:29,055 --> 00:03:32,642
+It told schools to help students find more
+private ways to search.
+
+61
+00:03:33,282 --> 00:03:35,605
+Google's answer: it hears the concerns,
+
+62
+00:03:35,645 --> 00:03:38,575
+and it shares the goal of helping students
+learn.
+
+63
+00:03:40,415 --> 00:03:43,501
+Senators from both parties had already
+written to
+
+64
+00:03:43,541 --> 00:03:47,010
+Google about AI in classrooms, in October
+and November.
+
+65
+00:03:47,650 --> 00:03:49,239
+On the thirtieth of November,
+
+66
+00:03:49,279 --> 00:03:51,430
+a group of House Democrats wrote to the
+
+67
+00:03:51,470 --> 00:03:54,351
+Justice Department and the Federal Trade
+Commission.
+
+68
+00:03:54,991 --> 00:03:57,353
+They asked whether Google is using its
+
+69
+00:03:57,393 --> 00:04:00,071
+search monopoly to protect its AI
+products.
+
+70
+00:04:00,711 --> 00:04:03,188
+They called it an attempt to "strong-arm
+schools."
+
+71
+00:04:03,828 --> 00:04:06,413
+The next day, eight parents sued Google in
+
+72
+00:04:06,453 --> 00:04:09,164
+federal court in Texas, for eleven
+children.
+
+73
+00:04:09,804 --> 00:04:11,321
+They aren't asking for money.
+
+74
+00:04:11,961 --> 00:04:15,420
+They want a judge to stop Google from
+tying Search to its AI.
+
+75
+00:04:16,060 --> 00:04:18,516
+Their complaint calls it "a Hobson's
+choice."
+
+76
+00:04:19,156 --> 00:04:20,972
+Nothing has been decided yet.
+
+77
+00:04:22,812 --> 00:04:24,372
+Now back to that sentence.
+
+78
+00:04:25,012 --> 00:04:27,575
+"Search and AI are deeply integrated."
+
+79
+00:04:28,215 --> 00:04:30,671
+Google said it to explain a school policy.
+
+80
+00:04:31,311 --> 00:04:33,746
+But it describes the Search everyone uses.
+
+81
+00:04:34,386 --> 00:04:37,266
+On a lot of searches, the first thing you
+see is
+
+82
+00:04:37,306 --> 00:04:40,490
+now a summary written by AI, sitting above
+the links.
+
+83
+00:04:41,130 --> 00:04:43,423
+The schools are the first to ask, out
+loud,
+
+84
+00:04:43,463 --> 00:04:46,082
+whether you can still have one without the
+other.
+
+85
+00:04:46,722 --> 00:04:49,967
+Los Angeles seems to have found a way, at
+least for now.
+
+86
+00:04:50,607 --> 00:04:54,727
+Whatever the courts decide, watch which
+answer Google gives the schools.
+
+87
+00:04:55,367 --> 00:04:57,994
+It's the same answer it's giving the rest
+of us.
